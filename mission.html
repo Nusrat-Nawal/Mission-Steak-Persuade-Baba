@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SteakFlix- Mission Steak: Persuade Baba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600;700&family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="mission.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!--Header-->
+  <header class="site-header">
+
+    <div class="header-bar-top"></div>
+
+    <nav class="navbar">
+
+      <div class="nav-brand">
+        <span class="brand-steak">STEAK</span>
+        <span class="brand-flix">FLIX</span>
+      </div>
+      
+      <div class="gen-warning">
+        <span>⚠️</span>
+        <p id="fatherLine"></p>
+      </div>
+      
+      <a href="index.html" class="back-btn">
+        ← পেছনে যান (Go Back)
+      </a>
+
+    </nav>
+
+    <div class="header-bar-bottom"></div>
+
+  </header>
+
+  <!--Mission status Bar-->
+  <div class="mbar">
+    <div class="mbar-t">🎯 মিশন: স্টেক বাঁচাও — কোরবানির আগেই জানুন</div>
+    <div class="mbar-hint">👆 গরুর যেকোনো অংশে ট্যাপ করুন</div>
+  </div>
+
+  <!--main grid -->
+  <div class="main">
+
+    <!--Left: Cow Image-->
+    <div class="cow-sec">
+      <h2 class="cow-title">গরুর মাংসের নকশা</h2>
+      <p class="cow-sub">কোন অংশ কতটা দামি — নিজেই বুঝুন, নিজেই সিদ্ধান্ত নিন</p>
+
+      <div class="cow-wrap">
+        <img src="/image/cow-cuts.jpg" alt="cow-parts"/>
+        
+        <!-- SVG Overlay with clickable parts -->
+        <svg class="cow-svg" viewBox="0 0 700 460" id="svg">
+
+          <!--Steak zone highlighting -->
+          <rect x="268" y="118" width="248" height="138" rx="7" fill="rgba(255,200,0,.04)" stroke="goldenrod" stroke-width="1.5" stroke-dasharray="7 4" opacity=".7"/>
+          <text class="steak-zone-label" x="392" y="111" text-anchor="middle">★  স্টেক এলাকা ★</text>
+
+          <!--LOIN-->
+          <g class="cpart" id="p-loin" onclick="pick('loin')">
+            <ellipse cx="412" cy="158" rx="52" ry="40" fill="#c0392b" stroke="#ff4422"/>
+            <text class="plabel" x="412" y="158" text-anchor="middle">কোমর</text>
+            <text class="plabel-en" x="412" y="178" text-anchor="middle">Loin / Sirloin</text>
+          </g>
+
+          <!-- RIB -->
+          <g class="cpart" id="p-rib" onclick="pick('rib')">
+            <ellipse cx="310" cy="190" rx="35" ry="48" fill="#c0392b" stroke="#e74c3c"/>
+            <text class="plabel" x="312" y="187" text-anchor="middle">পাঁজর</text>
+            <text class="plabel-en" x="312" y="201" text-anchor="middle">Rib / Ribeye</text>
+          </g>
+
+          <!-- TENDERLOIN -->
+          <g class="cpart" id="p-tenderloin" onclick="pick('tenderloin')">
+            <ellipse cx="402" cy="218" rx="46" ry="24" fill="#ff2200" stroke="#ff6600"/>
+            <text class="plabel" x="405" y="218" text-anchor="middle" font-size="10.5">টেন্ডারলয়েন</text>
+            <text class="plabel-en" x="408" y="230" text-anchor="middle" font-size="7.5">Tenderloin ⭐</text>
+          </g>
+
+          <!-- CHUCK -->
+          <g class="cpart" id="p-chuck" onclick="pick('chuck')">
+            <ellipse cx="208" cy="200" rx="46" ry="42" fill="#7a4020" stroke="#aa6030"/>
+            <text class="plabel" x="208" y="194" text-anchor="middle">ঘাড়</text>
+            <text class="plabel-en" x="208" y="208" text-anchor="middle">Chuck / Neck</text>
+          </g>
+
+          <!-- BRISKET -->
+          <g class="cpart" id="p-brisket" onclick="pick('brisket')">
+            <ellipse cx="206" cy="285" rx="58" ry="38" fill="#6a3015" stroke="#9a5025"/>
+            <text class="plabel" x="206" y="279" text-anchor="middle">বুকের মাংস</text>
+            <text class="plabel-en" x="206" y="293" text-anchor="middle">Brisket</text>
+          </g>
+
+          <!-- FLANK -->
+          <g class="cpart" id="p-flank" onclick="pick('flank')">
+            <ellipse cx="380" cy="290" rx="55" ry="36" fill="#5a3010" stroke="#8a5020"/>
+            <text class="plabel" x="380" y="284" text-anchor="middle">পেটের মাংস</text>
+            <text class="plabel-en" x="380" y="298" text-anchor="middle">Flank / Plate</text>
+          </g>
+
+          <!-- ROUND -->
+          <g class="cpart" id="p-round" onclick="pick('round')">
+            <ellipse cx="480" cy="290" rx="45" ry="36" fill="#4a2808" stroke="#7a4818"/>
+            <text class="plabel" x="470" y="290" text-anchor="middle">রান</text>
+            <text class="plabel-en" x="470" y="298" text-anchor="middle">Round / Rump</text>
+          </g>
+
+          <!-- SHANK -->
+          <g class="cpart" id="p-shank" onclick="pick('shank')">
+            <ellipse cx="275" cy="375" rx="40" ry="28" fill="#3a1f08" stroke="#6a3f18"/>
+            <text class="plabel" x="275" y="370" text-anchor="middle" font-size="12">পায়া</text>
+            <text class="plabel-en" x="275" y="382" text-anchor="middle" font-size="8">Shank / Hock</text>
+          </g>
+
+        </svg>
+      </div>
+
+      <p class="click-tip">👆 যেকোনো রঙিন অংশে চাপ দিন — বিস্তারিত দেখুন ডানদিকে</p>
+
+      <!--all select buttons -->
+      <div class="qbtns" id="qbtns">
+        <button class="qbtn sp" onclick="pick('loin')">কোমর</button>
+        <button class="qbtn sp" onclick="pick('rib')">পাঁজর</button>
+        <button class="qbtn sp" onclick="pick('tenderloin')">টেন্ডারলয়েন</button>
+        <button class="qbtn sp" onclick="pick('brisket')">বুক</button>
+        <button class="qbtn" onclick="pick('chuck')">ঘাড়</button>
+        <button class="qbtn" onclick="pick('flank')">পেট</button>
+        <button class="qbtn" onclick="pick('round')">রান</button>
+        <button class="qbtn" onclick="pick('shank')">পায়া</button>
+      </div>
+    </div>
+
+    <!--Right: Info Box -->
+    <div class="info-panel" id="panel">
+
+      <!--Empty state-->
+      <div class="empty" id="empty">
+        <div class="empty-icon">🐄</div>
+        <div class="empty-msg">
+          <strong>বাঁদিকের গরুর ছবিতে ট্যাপ করুন</strong>
+          প্রতিটি অংশের নাম, দাম,<br>কাটার নিয়ম — সব বাংলায়<br>এখানে দেখাবে।
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div id="content" style="display:none; flex-direction:column; height:100%;">
+        <div class="info-hdr">
+          <div class="info-name" id="iName">কোমরের মাংস</div>
+          <div class="info-en" id="iEn">LOIN / SIRLOIN</div>
+          <div class="info-badges" id="iBadges"></div>
+        </div>
+        <div class="info-body" id="iBody">
+          <!--mission.js -->
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="mission.js"></script>
+
+</body>
+</html>
