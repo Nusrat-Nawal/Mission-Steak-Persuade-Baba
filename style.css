@@ -408,3 +408,85 @@ html, body {
   .weapon { display: none; }
   .knife-cluster { font-size: 2rem; }
 }
+
+/*Css for other pages */
+
+.mini-page{
+  background: radial-gradient(circle at top, #120000, #050000);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  padding:20px;
+}
+
+.mini-box{
+  max-width:600px;
+  background: rgba(0,0,0,0.7);
+  border: 1px solid rgba(192,57,43,0.5);
+  padding: 25px;
+  border-radius: 6px;
+  text-align:center;
+  box-shadow: 0 0 30px rgba(255,50,0,0.2);
+}
+
+.mini-box h2{
+  font-family: var(--font-display);
+  color: var(--gold-light);
+  margin-bottom: 12px;
+  letter-spacing:2px;
+}
+
+.mini-box p{
+  font-size: 0.95rem;
+  line-height:1.7;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+.mini-img{
+  width:100%;
+  max-width:320px;
+  margin-bottom:15px;
+  border-radius:6px;
+  opacity:0.9;
+  border:1px solid #3a0000;
+}
+
+.mini-back{
+  display:inline-block;
+  margin-top:12px;
+  padding:8px 14px;
+  border:1px solid var(--red);
+  color:#fff;
+  text-decoration:none;
+  font-family: var(--font-nav);
+  transition:0.2s;
+}
+
+.mini-back:hover{
+  background: var(--red);
+}
+
+.jokes {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.jokes .upper ol {
+  line-height: 1.6; 
+  margin-bottom: 25px;
+  margin-top: 25px; 
+}
+
+.jokes li {
+  margin-bottom: 8px;
+}
+
+.jokes li ol {
+  margin-top: 3px;
+}
