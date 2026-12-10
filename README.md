@@ -6,5 +6,5 @@ Ribeye becomes random curry cubes. Tenderloin gets mixed with bones. Entire gene
 
 ### Features:
 1. Cinematic Landing Page.
-2. Interactive cow diagram with different steak parts , including cutting instructions and related manupulative informations.
+2. Interactive cow diagram with different steak parts , including cutting instructions and related manipulative informations.
 3. Small witty pages like movies, series, meat jokes, privacy policy, about us , FAQ etc.
